@@ -10,7 +10,8 @@ const httpServer = createServer(app);
 /* attach socket.io */
 const io = new Server(httpServer, {
   cors: {
-    origin: "guess100.vercel.app"
+    origin: "https://guess100.vercel.app",
+    methods: ["GET", "POST"]
   }
 });
 let count=0;
